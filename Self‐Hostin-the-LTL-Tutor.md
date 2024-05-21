@@ -26,4 +26,15 @@ This container can be deployed in any production environment using a variety of 
 
 # Where are logs stored?
 
-By default, the 
+By default, the LTL Tutor container stores logs to a local database file (`/src/db/database.db`). You can persist this file independent of database runs by [mounting a directory](https://docs.docker.com/storage/volumes/) in place of `src/db` during your container run. That is:
+
+```
+docker run --rm -it -v /path/to/store/db:/src/db -p 5000:5000 ltltutor
+```
+
+Alternately, you can set the `DATABASE_URL` environment variable to point at any [SQL Alchemy supported database](https://docs.sqlalchemy.org/en/20/core/engines.html), and the `ltltutor` container will store logs in this table.
+
+```
+docker run --rm -it -e DATABASE_URL=<url> -p 5000:5000 ltltutor
+```
+
