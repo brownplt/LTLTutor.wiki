@@ -1,4 +1,4 @@
-While the LTL Tutor is available at `ltltutor.com`, you can deploy and host your own version of the tutor.
+While the LTL Tutor is available at [ltl-tutor.xyz](https://www.ltl-tutor.xyz), you can deploy and host your own version of the tutor.
 
 
 
