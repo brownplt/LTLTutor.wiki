@@ -1,40 +1,24 @@
 
 
+An exercise takes the form of a JSON file, containing a list of questions.
+
+Each question has the following form:
+
+
 ```
 {
-        "question": "Whenever the Red light is on, it is off in the next state and on again in the state after that. ",
-        "description": "The questions ask about the state of an instrument panel over time. The panel has three colors: Red (red), Green (green), and Blue (blue).",
-        "type": "englishtoltl",
-        "options": [
-            {
-                "option": "(G (red -> (X !red) & (X (X red)) ))",
-                "isCorrect": true,
-                "misconceptions": []
-            },
-            {
-                "option": "(G ((red -> (F (! red))) & (X red)))",
-                "isCorrect": false,
-                "misconceptions": [
-                    "MisconceptionCode.Precedence",
-                    "MisconceptionCode.BadStateIndex"
-                ]
-            },
-            {
-                "option": "(F ((red -> (F (! red))) & (X red)))",
-                "isCorrect": false,
-                "misconceptions": [
-                    "MisconceptionCode.BadStateQuantification"
-                ]
-            },
-            {
-                "option": "((red -> (F (! red))) & (X red))",
-                "isCorrect": false,
-                "misconceptions": [
-                    "MisconceptionCode.ImplicitG"
-                ]
-            }
-        ]
-    },
+        "question": "Question text (required). This must be a question for English to LTL questions, and a formula for trace satisfaction questions.",
+        "description": "Any additional question text (optional)",
+        "type": <The type of a question. Can be "englishtoltl", "tracesat_yn" or "tracesat_mc">,
+        "options": <A list of question options>
+            // Each option looks as follows
+            //{
+            //    "option": "Option text to be shown to the user. This could be an LTL formula (for English to LTL) or a Spot word to represent a trace",
+            //    "isCorrect":<boolean denoting if this is a correct answer>
+            //    "misconceptions": <a list of misconceptions associated with this answer>
+            //}
 
-
+    }
 ```
+
+[An example exercise can be seen here](https://github.com/brownplt/LTLTutor/blob/model-views/src/static/lightpanel.json).
