@@ -28,7 +28,10 @@ This container can be deployed in any production environment using a variety of 
 
 
 # User Records
-If you do decide to host the LTL Tutor app, we ask you to periodically share user records with us so we can improve the tutor. These records are anonymous, and are transparently available to each user. An example record might look as follows:
+If you do decide to host the LTL Tutor app, we ask you to periodically share user records with us so we can improve the tutor. These records are anonymous, and are transparently available to each user. We will use these records to evaluate the tutor's overall efficacy (including the quality of generated questions and value of its feedback mechanisms) and improve our picture of LTL misconceptions (including identifying new misconception classes, and understanding more about the relative prevalence of existing misconceptions).
+
+
+ An example record might look as follows:
 ```
 {"21": {"user_id": "outnumbered-soilures", "timestamp": "2024-05-21 15:45:47", "misconception": "MisconceptionCode.ImplicitG", "question_text": "Eventually, it is not the case that from this point on, 'z' holds.\n ", "question_options": "[{\"value\": \"(F (! (G z)))\", \"misconceptions\": \"[]\"}, {\"value\": \"(F (! z))\", \"misconceptions\": \"['MisconceptionCode.ImplicitG']\"}, {\"value\": \"(! (G z))\", \"misconceptions\": \"['MisconceptionCode.ImplicitF', 'MisconceptionCode.OtherImplicit']\"}, {\"value\": \"(G (! (G z)))\", \"misconceptions\": \"['MisconceptionCode.BadStateQuantification']\"}]", "correct_answer": false}}
 ```
