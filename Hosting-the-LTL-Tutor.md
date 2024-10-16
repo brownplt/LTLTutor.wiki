@@ -19,7 +19,7 @@ docker build -t ltltutor:latest .
 
 3. You can now run the container as follows, making the tutor available on port 5000 on your local network.
 ```
-docker run --rm -it -p 5000:5000 -e SECRET_KEY=<secret> ltltutor
+docker run --rm -it -p 5000:5000 -e SECRET_KEY=secret ltltutor
 ```
 
 Since the LTL Tutor uses session authentication, you must provide it with a [secret key](https://flask-login.readthedocs.io/en/latest/) unique to your application.
