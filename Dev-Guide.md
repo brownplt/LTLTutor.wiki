@@ -2,7 +2,7 @@
 ## Server Side
 The LTL tutor is implemented as a Flask web server, and has the following key dependencies:
 
-- **ANTLR**, which is used to generate the parser for various LTL syntaxes. To modify the parser, first:
+- [ANTLR 4](https://github.com/antlr/antlr4), which is used to generate the parser for various LTL syntaxes. To modify the parser, first:
    - Make your ANTLR changes in `src/ltl.g4`. 
    - Regenerate the parser (in Python) by running `antlr4 -Dlanguage=Python3 ltl.g4`.
 - **[SPOT](https://spot.lre.epita.fr/)** : In order to generate LTL formulae, translate them to automata, and check the relations between them.
