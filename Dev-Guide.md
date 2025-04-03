@@ -29,5 +29,9 @@ To modify the parser, first:
    - Regenerate the parser (in Python) by running `antlr4 -Dlanguage=Python3 ltl.g4`.
 
 
-## Unit Tests
+## Tests
+
+Tests currently consist only of Unit Tests. These are run using the [unittest](https://docs.python.org/3/library/unittest.html) framework, and are in the [test](https://github.com/brownplt/LTLTutor/tree/main/test) directory.
+
+Test files must be of the form `test_*.py`
 
