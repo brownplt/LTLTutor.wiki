@@ -6,7 +6,7 @@
 The LTL tutor is implemented as a Flask web server, and uses:
 
 - [ANTLR 4](https://github.com/antlr/antlr4), to generate the parser for various LTL syntaxes. 
-- [SPOT](https://spot.lre.epita.fr/) to generate LTL formulae, translate them to automata, and check the relations between them.
+- [SPOT](https://anaconda.org/conda-forge/spot) to generate LTL formulae, translate them to automata, and check the relations between them.
 - [SQLAlchemy](https://www.sqlalchemy.org/) as an ORM. This is primarily used for logging.
 - [Flask-Login](https://flask-login.readthedocs.io/en/latest/) for user session management.
 
